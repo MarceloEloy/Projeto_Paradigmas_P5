@@ -1,0 +1,8 @@
+CREATE TABLE Tutor (
+    id_tutor INT PRIMARY KEY AUTO_INCREMENT,
+    nome VARCHAR(100) NOT NULL,
+    telefone VARCHAR(20) NOT NULL,
+    email VARCHAR(100),
+    endereco VARCHAR(200),
+    data_cadastro TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

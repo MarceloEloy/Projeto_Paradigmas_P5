@@ -1,0 +1,5 @@
+CREATE TABLE Servico (
+    id_servico INT PRIMARY KEY AUTO_INCREMENT,
+    descricao VARCHAR(100) NOT NULL,
+    valor DECIMAL(10,2) NOT NULL
+);
